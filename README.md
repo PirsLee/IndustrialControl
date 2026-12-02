@@ -10,3 +10,10 @@ Industrial control solution
 ## IEC61499
 
 - Eclipse 4diac
+
+## Distribution System
+
+- MIT 6.824/MIT 6.5840
+- Cornell CS 5414
+- UPenn CIS 5050
+- UIUC CS 425/ECE 428
