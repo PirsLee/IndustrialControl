@@ -6,3 +6,7 @@ Industrial control solution
 - Eclipse BaSyx/Ditto：工业数字孪生，本质上是期望状态+reconcile
 - KubeEdge/OpenYurt：边缘K8s，专门解决断网自治问题
 - etcd/consul：共识算法
+
+## IEC61499
+
+- Eclipse 4diac
